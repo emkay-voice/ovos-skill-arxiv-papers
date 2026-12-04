@@ -109,3 +109,7 @@ e-print repository operated by Cornell University.
 
 ## Tags
 #science #research #arxiv #papers #provider
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
