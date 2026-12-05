@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-arxiv-papers"
-version = "0.2.0a1"
+version = "0.2.0"
 description = "Reads arXiv paper abstracts aloud. Provider for ovos-common-reading-pipeline-plugin - no standalone voice interface."
 readme = "README.md"
 license = {text = "Apache-2.0"}
